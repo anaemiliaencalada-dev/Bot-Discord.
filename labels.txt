@@ -1,0 +1,4 @@
+0 Madera
+1 Plástico
+2 Metal
+3 Vidrio
